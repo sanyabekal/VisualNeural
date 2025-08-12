@@ -1,0 +1,16 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <title>Visionary NeuralNet</title>
+  </head>
+  <body>
+    <h1>Upload Handwritten Character</h1>
+    <form method="POST" enctype="multipart/form-data">
+      <input type="file" name="file" required />
+      <button type="submit">Predict</button>
+    </form>
+    {% if prediction is not none %}
+    <h2>Prediction: {{ prediction }}</h2>
+    {% endif %}
+  </body>
+</html>
